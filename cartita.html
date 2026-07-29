@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Cartita ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+body{
+
+    margin:0;
+    min-height:100vh;
+
+    background:#CDD0DB;
+
+    font-family:'Playfair Display', serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+
+/* Música */
+
+audio{
+
+    display:none;
+
+}
+
+
+/* Corazones */
+
+.corazon{
+
+    position:absolute;
+
+    color:#F7B557;
+
+    font-size:28px;
+
+    animation:flotar 6s infinite ease-in-out;
+
+    opacity:0.8;
+
+}
+
+
+.corazon:nth-child(1){
+    left:10%;
+    top:20%;
+}
+
+
+.corazon:nth-child(2){
+    right:15%;
+    top:30%;
+    animation-delay:2s;
+}
+
+
+.corazon:nth-child(3){
+    left:50%;
+    bottom:10%;
+    animation-delay:4s;
+}
+
+
+
+@keyframes flotar{
+
+0%{
+    transform:translateY(0);
+}
+
+50%{
+    transform:translateY(-25px);
+}
+
+100%{
+    transform:translateY(0);
+}
+
+}
+
+
+
+/* Contenedor */
+
+.contenedor{
+
+    width:85%;
+
+    max-width:1000px;
+
+    display:flex;
+
+    background:#F7F8FC;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+
+    animation:aparecer 1.2s ease;
+
+}
+
+
+
+@keyframes aparecer{
+
+from{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+}
+
+
+
+/* Lado izquierdo */
+
+.izquierda{
+
+    width:50%;
+
+    background:#9197AA;
+
+    color:white;
+
+    padding:50px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+
+
+.izquierda h1{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.izquierda span{
+
+    color:#F7B557;
+
+}
+
+
+
+
+/* Lado derecho */
+
+.derecha{
+
+    width:50%;
+
+    padding:50px;
+
+    color:#5E6475;
+
+    background:#F7F8FC;
+
+}
+
+
+
+.derecha p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.firma{
+
+    color:#9197AA;
+
+    font-size:25px;
+
+    font-weight:bold;
+
+    text-align:right;
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<audio autoplay loop id="musica">
+
+    <source src="audio/musica.mp3" type="audio/mpeg">
+
+</audio>
+
+
+
+<div class="corazon">♡</div>
+<div class="corazon">♡</div>
+<div class="corazon">♡</div>
+
+
+
+<div class="contenedor">
+
+
+<div class="izquierda">
+
+
+<h1>
+𑣲 Para mi niño bonito <span>.ᐟ</span>
+</h1>
+
+
+<p>
+Una pequeña carta hecha con mucho cariño.
+</p>
+
+
+</div>
+
+
+
+<div class="derecha">
+
+
+<p>
+Expresarte mi amor con palabras se queda corto frente a mi pensamiento, porque eres merecedor del mundo entero.
+</p>
+
+
+<p>
+Cada pestaña, lunar y sonrisa tuya son mi felicidad. Muchas veces no me basta con verte, sino sentirte, tocarte.
+</p>
+
+
+<p>
+No sé cómo se sentirá estar en las nubes, pero al estar contigo siento que todo puede ser posible, incluso los sueños que planeo junto a ti.
+</p>
+
+
+<p>
+Quédate a mi lado, volvámonos eternos al detener el tiempo, porque no bastan las horas a tu lado, quiero vida y muerte contigo.
+</p>
+
+
+<p class="firma">
+Con mucho amor ♡
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+window.onload = function(){
+
+    let musica = document.getElementById("musica");
+
+    musica.play();
+
+};
+
+</script>
+
+
+
+</body>
+
+</html>

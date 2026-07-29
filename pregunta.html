@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+body{
+
+    margin:0;
+
+    background:#8B6F7A;
+
+    color:white;
+
+    font-family:'Playfair Display', serif;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+
+
+.contenedor{
+
+    text-align:center;
+
+    width:80%;
+
+}
+
+
+
+h1{
+
+    font-size:50px;
+
+    margin-bottom:35px;
+
+    font-weight:600;
+
+}
+
+
+
+p{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    line-height:1.6;
+
+}
+
+
+
+.botones{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+}
+
+
+
+button{
+
+    padding:15px 50px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#9197AA;
+
+    color:white;
+
+    font-size:22px;
+
+    font-family:'Playfair Display', serif;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#F7B557;
+
+    color:#8B6F7A;
+
+}
+
+
+
+#no{
+
+    position:relative;
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="contenedor">
+
+
+<h1>
+Tengo algo que preguntarte...
+</h1>
+
+
+<p>
+¿Me amas? (˶˃ ᵕ ˂˶)
+</p>
+
+
+
+<div class="botones">
+
+
+<a href="cartita.html">
+
+<button>
+Sí ♡
+</button>
+
+</a>
+
+
+
+<button id="no">
+No
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+const botonNo = document.getElementById("no");
+
+
+botonNo.addEventListener("mouseover", function(){
+
+
+    botonNo.style.position="absolute";
+
+    botonNo.style.left=Math.random()*80+"%";
+
+    botonNo.style.top=Math.random()*80+"%";
+
+
+});
+
+
+</script>
+
+
+
+</body>
+
+</html>
